@@ -4,7 +4,7 @@ Moodle TinyMCE plugin (`tiny_transparent`) that marks selected text as transpare
 
 ## Requirements
 
-- Moodle 5.3 or later
+- Moodle 5.2–5.3
 - TinyMCE editor (`editor_tiny`)
 
 A zip named `tiny_transparent.zip` should contain a top-level `transparent/` folder (with `version.php` inside it), not a nested `tiny_transparent/` directory.
